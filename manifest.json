@@ -1,0 +1,16 @@
+{
+  "name": "MultiPage Translato",
+  "id": "0000000000000000000",
+  "api": "1.0.0",
+  "main": "code.js",
+  "ui": "ui.html",
+  "editorType": ["figma"],
+  "documentAccess": "dynamic-page",
+  "networkAccess": {
+    "allowedDomains": [
+      "https://translate.googleapis.com",
+      "https://api.mymemory.translated.net"
+    ],
+    "reasoning": "Translation API access for translating text layers"
+  }
+}
